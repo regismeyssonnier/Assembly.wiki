@@ -4,7 +4,7 @@ The program **spamu** can send some _**data AAAAAAAA**_ to a **server** and try 
 
 ## 2. What is it ?
 
-This program may be a joke or annoying for some people. It's a very complicated program
+This program may be a joke or annoying for some people. It's a very complicated program.
 
 ## 3. Use Socket UDP
 
