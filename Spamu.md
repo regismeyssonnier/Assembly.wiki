@@ -20,3 +20,9 @@ The data are sent by the _**UDP protocol**_. The **`socket`** syscall do that.
     	syscall
     	leave
     	ret
+
+```
+
+## 4. How to use it ?
+
+The program ask you the **IP address** and the **port** of the target.
