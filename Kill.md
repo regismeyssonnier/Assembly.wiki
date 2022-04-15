@@ -1,6 +1,6 @@
 ## 1. Kill
 
-The function `kill` in the file **kill.asm** _**kill all the process**_ in the computer !!!!!
+The syscall `kill` in the file **kill.asm** _**kill all the process**_ in the computer !!!!!
 
 ```assembly
     kill:
