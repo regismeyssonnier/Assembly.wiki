@@ -1,6 +1,6 @@
 ## 1. Keylogger
 
-The file kt.asm listen the key taped in the keyboard and save them in a file. You can spy all the person who writed on your keyboard.
+The file **kt.asm** listen the key _**taped in the keyboard**_ and _**save them**_ in a file. You can **spy** all the person who writed on your keyboard.
 
 ## 2. Save key 
 
