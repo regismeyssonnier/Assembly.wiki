@@ -11,4 +11,4 @@ Look at this **wiki** to see what you can do with these files **.asm**
 
 ## 3. Installation
 
-Use the **nasm** compiler [here](https://www.nasm.us/pub/nasm/releasebuilds/2.15.05/).
+Use the **nasm** compiler. Download [here](https://www.nasm.us/pub/nasm/releasebuilds/2.15.05/).
